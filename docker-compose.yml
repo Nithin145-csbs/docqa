@@ -1,0 +1,37 @@
+# Local full stack:  docker compose up --build
+#   frontend -> http://localhost:5173
+#   backend  -> http://localhost:8000/docs  (interactive API docs)
+services:
+  backend:
+    build: ./backend
+    env_file:
+      - path: .env
+        required: false   # create it from .env.example
+    environment:
+      DATABASE_URL: sqlite:////app/data/docqa.db
+      CHROMA_PATH: /app/data/chroma
+      CORS_ORIGINS: http://localhost:5173
+    ports:
+      - "8000:8000"
+    volumes:
+      - docqa-data:/app/data   # users, chats and vectors survive restarts
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/api/health')"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+      start_period: 40s        # the embedding model takes a while to load
+
+  frontend:
+    build:
+      context: ./frontend
+      args:
+        VITE_API_URL: http://localhost:8000
+    ports:
+      - "5173:80"
+    depends_on:
+      backend:
+        condition: service_healthy
+
+volumes:
+  docqa-data:

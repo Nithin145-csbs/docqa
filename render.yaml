@@ -1,0 +1,28 @@
+# Render Blueprint: New > Blueprint > pick this repo.
+services:
+  - type: web
+    name: docqa-api
+    runtime: docker
+    rootDir: backend
+    plan: starter            # a persistent disk needs a paid plan
+    healthCheckPath: /api/health
+    disk:
+      name: docqa-data
+      mountPath: /app/data
+      sizeGB: 1
+    envVars:
+      - key: LLM_PROVIDER
+        value: anthropic     # use "extractive" if you have no API key yet
+      - key: ANTHROPIC_API_KEY
+        sync: false          # paste in the Render dashboard
+      - key: JWT_SECRET
+        generateValue: true
+      - key: DATABASE_URL
+        value: sqlite:////app/data/docqa.db
+      - key: CHROMA_PATH
+        value: /app/data/chroma
+      - key: CORS_ORIGINS
+        sync: false          # REQUIRED: paste your exact Vercel URL, e.g.
+                             # https://docqa-yourname.vercel.app (https, no trailing slash)
+      - key: ENVIRONMENT
+        value: production
