@@ -1,0 +1,615 @@
+[
+  {
+    "id": "q01",
+    "question": "What is the monthly rent for the Koramangala flat?",
+    "answerable": true,
+    "source_file": "lease_koramangala_bengaluru.pdf",
+    "evidence": "monthly rent of Rs. 32,000",
+    "must_include": [
+      [
+        "32,000",
+        "32000",
+        "thirty two thousand"
+      ]
+    ]
+  },
+  {
+    "id": "q02",
+    "question": "By which day of the month must the Koramangala rent be paid?",
+    "answerable": true,
+    "source_file": "lease_koramangala_bengaluru.pdf",
+    "evidence": "on or before the 5th day",
+    "must_include": [
+      [
+        "5th",
+        "fifth",
+        "5 "
+      ]
+    ]
+  },
+  {
+    "id": "q03",
+    "question": "What late fee applies if the Koramangala rent is paid late?",
+    "answerable": true,
+    "source_file": "lease_koramangala_bengaluru.pdf",
+    "evidence": "late fee of Rs. 500 per day",
+    "must_include": [
+      [
+        "500"
+      ]
+    ]
+  },
+  {
+    "id": "q04",
+    "question": "How much is the monthly maintenance charge in the Koramangala lease?",
+    "answerable": true,
+    "source_file": "lease_koramangala_bengaluru.pdf",
+    "evidence": "maintenance charge of Rs. 3,500 per month",
+    "must_include": [
+      [
+        "3,500",
+        "3500"
+      ]
+    ]
+  },
+  {
+    "id": "q05",
+    "question": "Who pays water charges for the Koramangala flat?",
+    "answerable": true,
+    "source_file": "lease_koramangala_bengaluru.pdf",
+    "evidence": "Water charges are included in the maintenance charge",
+    "must_include": [
+      [
+        "maintenance"
+      ]
+    ]
+  },
+  {
+    "id": "q06",
+    "question": "How much security deposit did Ananya Rao pay?",
+    "answerable": true,
+    "source_file": "lease_koramangala_bengaluru.pdf",
+    "evidence": "security deposit of Rs. 1,60,000",
+    "must_include": [
+      [
+        "1,60,000",
+        "160000",
+        "1.6 lakh",
+        "one lakh sixty"
+      ]
+    ]
+  },
+  {
+    "id": "q07",
+    "question": "Within how many days is the Koramangala security deposit refunded?",
+    "answerable": true,
+    "source_file": "lease_koramangala_bengaluru.pdf",
+    "evidence": "refunded within 15 days",
+    "must_include": [
+      [
+        "15"
+      ]
+    ]
+  },
+  {
+    "id": "q08",
+    "question": "How long is the lock-in period for the Koramangala flat?",
+    "answerable": true,
+    "source_file": "lease_koramangala_bengaluru.pdf",
+    "evidence": "The first 6 months of the tenancy are a lock-in period",
+    "must_include": [
+      [
+        "6 months",
+        "six months"
+      ]
+    ]
+  },
+  {
+    "id": "q09",
+    "question": "What is the notice period after the lock-in for the Koramangala lease?",
+    "answerable": true,
+    "source_file": "lease_koramangala_bengaluru.pdf",
+    "evidence": "two months' written notice",
+    "must_include": [
+      [
+        "two months",
+        "2 months"
+      ]
+    ]
+  },
+  {
+    "id": "q10",
+    "question": "By what percentage does the Koramangala rent increase on renewal?",
+    "answerable": true,
+    "source_file": "lease_koramangala_bengaluru.pdf",
+    "evidence": "increase by 5 percent",
+    "must_include": [
+      [
+        "5"
+      ]
+    ]
+  },
+  {
+    "id": "q11",
+    "question": "What painting charges does the tenant pay when vacating the Koramangala flat?",
+    "answerable": true,
+    "source_file": "lease_koramangala_bengaluru.pdf",
+    "evidence": "painting charges of Rs. 12,000",
+    "must_include": [
+      [
+        "12,000",
+        "12000"
+      ]
+    ]
+  },
+  {
+    "id": "q12",
+    "question": "Can the Koramangala tenant keep a pet?",
+    "answerable": true,
+    "source_file": "lease_koramangala_bengaluru.pdf",
+    "evidence": "one small pet only with the prior written consent",
+    "must_include": [
+      [
+        "consent",
+        "permission"
+      ],
+      [
+        "10,000",
+        "10000",
+        "one small pet"
+      ]
+    ]
+  },
+  {
+    "id": "q13",
+    "question": "Is subletting allowed in the Koramangala flat?",
+    "answerable": true,
+    "source_file": "lease_koramangala_bengaluru.pdf",
+    "evidence": "shall not sublet",
+    "must_include": [
+      [
+        "not",
+        "no"
+      ]
+    ]
+  },
+  {
+    "id": "q14",
+    "question": "Which parking slot is allotted to the Koramangala tenant?",
+    "answerable": true,
+    "source_file": "lease_koramangala_bengaluru.pdf",
+    "evidence": "parking slot, number P-17",
+    "must_include": [
+      [
+        "p-17",
+        "p17"
+      ]
+    ]
+  },
+  {
+    "id": "q15",
+    "question": "How much notice must the landlord give before inspecting the Koramangala flat?",
+    "answerable": true,
+    "source_file": "lease_koramangala_bengaluru.pdf",
+    "evidence": "at least 24 hours' notice",
+    "must_include": [
+      [
+        "24"
+      ]
+    ]
+  },
+  {
+    "id": "q16",
+    "question": "Who pays for minor repairs under Rs. 2,000 in the Koramangala lease?",
+    "answerable": true,
+    "source_file": "lease_koramangala_bengaluru.pdf",
+    "evidence": "Minor repairs costing less than Rs. 2,000 per instance shall be borne by the Tenant",
+    "must_include": [
+      [
+        "tenant"
+      ]
+    ]
+  },
+  {
+    "id": "q17",
+    "question": "When does the Koramangala tenancy end?",
+    "answerable": true,
+    "source_file": "lease_koramangala_bengaluru.pdf",
+    "evidence": "ending on 31 January 2027",
+    "must_include": [
+      [
+        "31 january 2027",
+        "january 31, 2027",
+        "31/01/2027"
+      ]
+    ]
+  },
+  {
+    "id": "q18",
+    "question": "What is the monthly license fee for the Andheri flat in the first year?",
+    "answerable": true,
+    "source_file": "leave_license_andheri_mumbai.docx",
+    "evidence": "Rs. 45,000 for the first 12 months",
+    "must_include": [
+      [
+        "45,000",
+        "45000"
+      ]
+    ]
+  },
+  {
+    "id": "q19",
+    "question": "What is the Andheri license fee in the second year?",
+    "answerable": true,
+    "source_file": "leave_license_andheri_mumbai.docx",
+    "evidence": "Rs. 47,250 for the next 12 months",
+    "must_include": [
+      [
+        "47,250",
+        "47250"
+      ]
+    ]
+  },
+  {
+    "id": "q20",
+    "question": "How much is the security deposit for the Andheri flat?",
+    "answerable": true,
+    "source_file": "leave_license_andheri_mumbai.docx",
+    "evidence": "security deposit of Rs. 2,00,000",
+    "must_include": [
+      [
+        "2,00,000",
+        "200000",
+        "2 lakh",
+        "two lakh"
+      ]
+    ]
+  },
+  {
+    "id": "q21",
+    "question": "When is the Andheri deposit refunded?",
+    "answerable": true,
+    "source_file": "leave_license_andheri_mumbai.docx",
+    "evidence": "hand over the keys",
+    "must_include": [
+      [
+        "keys",
+        "vacant possession",
+        "hand over"
+      ]
+    ]
+  },
+  {
+    "id": "q22",
+    "question": "What interest rate applies to late payments in the Mumbai leave and license agreement?",
+    "answerable": true,
+    "source_file": "leave_license_andheri_mumbai.docx",
+    "evidence": "18 percent per annum",
+    "must_include": [
+      [
+        "18"
+      ]
+    ]
+  },
+  {
+    "id": "q23",
+    "question": "How long is the lock-in period in the Andheri agreement?",
+    "answerable": true,
+    "source_file": "leave_license_andheri_mumbai.docx",
+    "evidence": "lock-in period of 12 months",
+    "must_include": [
+      [
+        "12 months",
+        "twelve months",
+        "one year",
+        "1 year"
+      ]
+    ]
+  },
+  {
+    "id": "q24",
+    "question": "What notice period applies after the lock-in for the Andheri flat?",
+    "answerable": true,
+    "source_file": "leave_license_andheri_mumbai.docx",
+    "evidence": "one month's written notice",
+    "must_include": [
+      [
+        "one month",
+        "1 month"
+      ]
+    ]
+  },
+  {
+    "id": "q25",
+    "question": "Who pays the stamp duty and registration charges for the Andheri agreement?",
+    "answerable": true,
+    "source_file": "leave_license_andheri_mumbai.docx",
+    "evidence": "shared equally",
+    "must_include": [
+      [
+        "equal",
+        "both",
+        "50"
+      ]
+    ]
+  },
+  {
+    "id": "q26",
+    "question": "Within how many days must police verification be done for the Andheri flat?",
+    "answerable": true,
+    "source_file": "leave_license_andheri_mumbai.docx",
+    "evidence": "within 7 days",
+    "must_include": [
+      [
+        "7",
+        "seven"
+      ]
+    ]
+  },
+  {
+    "id": "q27",
+    "question": "Who pays the society maintenance charges for the Andheri flat?",
+    "answerable": true,
+    "source_file": "leave_license_andheri_mumbai.docx",
+    "evidence": "Society maintenance charges and property tax shall be paid by the Licensor",
+    "must_include": [
+      [
+        "licensor",
+        "farida",
+        "owner"
+      ]
+    ]
+  },
+  {
+    "id": "q28",
+    "question": "Is smoking allowed inside the Andheri flat?",
+    "answerable": true,
+    "source_file": "leave_license_andheri_mumbai.docx",
+    "evidence": "Smoking is not permitted inside the flat",
+    "must_include": [
+      [
+        "not",
+        "no"
+      ]
+    ]
+  },
+  {
+    "id": "q29",
+    "question": "How often must the air conditioners be serviced in the Andheri flat?",
+    "answerable": true,
+    "source_file": "leave_license_andheri_mumbai.docx",
+    "evidence": "serviced twice a year",
+    "must_include": [
+      [
+        "twice",
+        "two times",
+        "2 times"
+      ]
+    ]
+  },
+  {
+    "id": "q30",
+    "question": "What refrigerator is provided in the Andheri flat?",
+    "answerable": true,
+    "source_file": "leave_license_andheri_mumbai.docx",
+    "evidence": "Samsung 253 litre",
+    "must_include": [
+      [
+        "samsung"
+      ],
+      [
+        "253"
+      ]
+    ]
+  },
+  {
+    "id": "q31",
+    "question": "What is the carpet area of the Andheri flat?",
+    "answerable": true,
+    "source_file": "leave_license_andheri_mumbai.docx",
+    "evidence": "650 square feet",
+    "must_include": [
+      [
+        "650"
+      ]
+    ]
+  },
+  {
+    "id": "q32",
+    "question": "What happens if the Andheri license fee is unpaid for two consecutive months?",
+    "answerable": true,
+    "source_file": "leave_license_andheri_mumbai.docx",
+    "evidence": "terminate this agreement by giving 15 days' notice",
+    "must_include": [
+      [
+        "terminate"
+      ],
+      [
+        "15"
+      ]
+    ]
+  },
+  {
+    "id": "q33",
+    "question": "What is the monthly rent for the Gachibowli shop?",
+    "answerable": true,
+    "source_file": "commercial_lease_gachibowli.txt",
+    "evidence": "monthly rent of Rs. 1,20,000 plus applicable GST",
+    "must_include": [
+      [
+        "1,20,000",
+        "120000",
+        "1.2 lakh",
+        "one lakh twenty"
+      ]
+    ]
+  },
+  {
+    "id": "q34",
+    "question": "How long is the rent-free fit-out period for the cafe?",
+    "answerable": true,
+    "source_file": "commercial_lease_gachibowli.txt",
+    "evidence": "rent-free fit-out period of 60 days",
+    "must_include": [
+      [
+        "60",
+        "sixty"
+      ]
+    ]
+  },
+  {
+    "id": "q35",
+    "question": "How much security deposit did Brewbox Cafe pay?",
+    "answerable": true,
+    "source_file": "commercial_lease_gachibowli.txt",
+    "evidence": "security deposit of Rs. 7,20,000",
+    "must_include": [
+      [
+        "7,20,000",
+        "720000",
+        "7.2 lakh",
+        "seven lakh twenty"
+      ]
+    ]
+  },
+  {
+    "id": "q36",
+    "question": "What is the lock-in period for the Gachibowli commercial lease?",
+    "answerable": true,
+    "source_file": "commercial_lease_gachibowli.txt",
+    "evidence": "lock-in period of 3 years",
+    "must_include": [
+      [
+        "3 years",
+        "three years"
+      ]
+    ]
+  },
+  {
+    "id": "q37",
+    "question": "What are the CAM charges for the Gachibowli shop?",
+    "answerable": true,
+    "source_file": "commercial_lease_gachibowli.txt",
+    "evidence": "Rs. 18 per square foot per month",
+    "must_include": [
+      [
+        "18"
+      ]
+    ]
+  },
+  {
+    "id": "q38",
+    "question": "What is the sanctioned electricity load for the shop?",
+    "answerable": true,
+    "source_file": "commercial_lease_gachibowli.txt",
+    "evidence": "sanctioned load of 40 kW",
+    "must_include": [
+      [
+        "40"
+      ]
+    ]
+  },
+  {
+    "id": "q39",
+    "question": "Until what time can the cafe operate?",
+    "answerable": true,
+    "source_file": "commercial_lease_gachibowli.txt",
+    "evidence": "between 7 AM and 11 PM",
+    "must_include": [
+      [
+        "11 pm",
+        "11pm",
+        "11:00 pm",
+        "23:00"
+      ]
+    ]
+  },
+  {
+    "id": "q40",
+    "question": "Where is the seat of arbitration for disputes under the commercial lease?",
+    "answerable": true,
+    "source_file": "commercial_lease_gachibowli.txt",
+    "evidence": "The seat of arbitration shall be Hyderabad",
+    "must_include": [
+      [
+        "hyderabad"
+      ]
+    ]
+  },
+  {
+    "id": "q41",
+    "question": "By how much does the Gachibowli rent increase each year?",
+    "answerable": true,
+    "source_file": "commercial_lease_gachibowli.txt",
+    "evidence": "increase by 5 percent every year",
+    "must_include": [
+      [
+        "5"
+      ]
+    ]
+  },
+  {
+    "id": "q42",
+    "question": "What is the WiFi password for the Koramangala flat?",
+    "answerable": false,
+    "source_file": null,
+    "evidence": null,
+    "must_include": []
+  },
+  {
+    "id": "q43",
+    "question": "Is gym or swimming pool access included in the Andheri flat?",
+    "answerable": false,
+    "source_file": null,
+    "evidence": null,
+    "must_include": []
+  },
+  {
+    "id": "q44",
+    "question": "What is the landlord's phone number in the Koramangala agreement?",
+    "answerable": false,
+    "source_file": null,
+    "evidence": null,
+    "must_include": []
+  },
+  {
+    "id": "q45",
+    "question": "Is the cafe allowed to serve alcohol?",
+    "answerable": false,
+    "source_file": null,
+    "evidence": null,
+    "must_include": []
+  },
+  {
+    "id": "q46",
+    "question": "What is the PAN number of Farida Shaikh?",
+    "answerable": false,
+    "source_file": null,
+    "evidence": null,
+    "must_include": []
+  },
+  {
+    "id": "q47",
+    "question": "How far is the Koramangala flat from the nearest metro station?",
+    "answerable": false,
+    "source_file": null,
+    "evidence": null,
+    "must_include": []
+  },
+  {
+    "id": "q48",
+    "question": "What is the capital of France?",
+    "answerable": false,
+    "source_file": null,
+    "evidence": null,
+    "must_include": []
+  },
+  {
+    "id": "q49",
+    "question": "Who is the property manager for Cyber Plaza?",
+    "answerable": false,
+    "source_file": null,
+    "evidence": null,
+    "must_include": []
+  }
+]
