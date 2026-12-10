@@ -13,9 +13,12 @@ RUN useradd --create-home --home-dir /home/app app && mkdir -p /app/data && chow
 COPY requirements.txt .
 RUN pip install -r requirements.txt
 
-# Download the ~80 MB embedding model at build time, so the first request isn't slow.
+# Hosted ONNX builds can cache the model in the image; the local hash demo does not need it.
+ARG PRELOAD_ONNX_MODEL=true
 USER app
-RUN python -c "from chromadb.utils.embedding_functions import ONNXMiniLM_L6_V2; ONNXMiniLM_L6_V2()(['warm up'])"
+RUN if [ "$PRELOAD_ONNX_MODEL" = "true" ]; then \
+      python -c "from chromadb.utils.embedding_functions import ONNXMiniLM_L6_V2; ONNXMiniLM_L6_V2()(['warm up'])"; \
+    fi
 
 COPY --chown=app:app app ./app
 

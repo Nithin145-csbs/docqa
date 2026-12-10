@@ -106,16 +106,20 @@ flowchart LR
 
 ## 5. Run it locally
 
-### Option A: Docker (one command)
+### Option A: Docker
 
 ```bash
-cp .env.example .env          # then put your ANTHROPIC_API_KEY and a random JWT_SECRET in it
+cp .env.example .env          # PowerShell: Copy-Item .env.example .env
 docker compose up --build
 ```
 
 Open http://localhost:5173 (app) and http://localhost:8000/docs (interactive API docs).
 
-> No API key yet? Set `LLM_PROVIDER=extractive` in `.env` to try everything offline.
+The example starts in offline demo mode (`LLM_PROVIDER=extractive`, `EMBEDDING_PROVIDER=hash`), so it needs no API key or model download. First-time installation still needs access to package registries.
+
+To try hosted Claude, set `LLM_PROVIDER=anthropic` and supply `ANTHROPIC_API_KEY` in your local `.env`. To switch to local ONNX embeddings, set `EMBEDDING_PROVIDER=onnx`; the model is downloaded on first use unless you also set `DOCQA_PRELOAD_ONNX_MODEL=true` before the Docker build. After changing embedding providers, start with a fresh local collection or reingest the documents.
+
+Local Compose ports are bound to loopback. For deployment, generate a unique `JWT_SECRET` of at least 32 characters. Do not commit `.env`.
 
 ### Option B: Without Docker (best for development)
 
@@ -126,7 +130,7 @@ cd backend
 python -m venv .venv
 source .venv/bin/activate          # Windows: .venv\Scripts\activate
 pip install -r requirements-dev.txt
-cp ../.env.example .env            # edit it: ANTHROPIC_API_KEY, JWT_SECRET
+cp ../.env.example .env            # PowerShell: Copy-Item ../.env.example .env
 uvicorn app.main:app --reload      # http://localhost:8000/docs
 ```
 
@@ -134,7 +138,7 @@ uvicorn app.main:app --reload      # http://localhost:8000/docs
 
 ```bash
 cd frontend
-npm install
+npm ci
 cp .env.example .env               # VITE_API_URL=http://localhost:8000
 npm run dev                        # http://localhost:5173
 ```

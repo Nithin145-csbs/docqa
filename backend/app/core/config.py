@@ -12,8 +12,10 @@ Example:
 from functools import lru_cache
 from typing import Literal
 
-from pydantic import Field
+from pydantic import Field, model_validator
 from pydantic_settings import BaseSettings, SettingsConfigDict
+
+DEVELOPMENT_JWT_SECRET = "change-me-in-production"
 
 
 class Settings(BaseSettings):
@@ -30,7 +32,7 @@ class Settings(BaseSettings):
     chroma_collection: str = "doc_chunks"
 
     # --- Auth ------------------------------------------------------------
-    jwt_secret: str = Field(default="change-me-in-production", min_length=16)
+    jwt_secret: str = Field(default=DEVELOPMENT_JWT_SECRET, min_length=16)
     jwt_algorithm: str = "HS256"
     jwt_expire_minutes: int = 60 * 24
 
@@ -77,6 +79,14 @@ class Settings(BaseSettings):
     rate_limit_chat_per_minute: int = 20
     rate_limit_upload_per_minute: int = 10
     rate_limit_auth_per_minute: int = 10
+
+    @model_validator(mode="after")
+    def validate_production_secret(self) -> "Settings":
+        if self.environment == "production" and (
+            self.jwt_secret == DEVELOPMENT_JWT_SECRET or len(self.jwt_secret.strip()) < 32
+        ):
+            raise ValueError("Production requires a unique JWT_SECRET of at least 32 characters.")
+        return self
 
     @property
     def cors_origin_list(self) -> list[str]:
